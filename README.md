@@ -227,7 +227,9 @@ use before outputting the generated JS and source map.
   if it isn't associated with an original column. The column number
   is 0-based.
 
-- `source`: The original source's filename; null if no filename is provided.
+- `source`: The original source's filename. An empty string is a valid
+  filename. If both line and column are supplied, a missing or null source
+  throws a `TypeError`. Use `null` for all three to create an unmapped node.
 
 - `chunk`: Optional. Is immediately passed to `SourceNode.prototype.add`, see
   below.
