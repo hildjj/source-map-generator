@@ -1,5 +1,10 @@
+minimumReleaseAgeExclude:
+  - "@cto.af/sync-extracted@0.0.0"
+  - minimatch@11.0.29
 overrides:
-  "ajv@8.20.0>fasturi": ^3.1.9
-  "table@6.9.0>fasturi": ^3.1.9
-  glob: ~14.0.6
-  minimatch: ~11.0.9
+  glob: ~15.0.17
+  minimatch: ~11.0.29
+  htmlparser2@7.2.0>domutils: 4.1.0
+# Remove once source-map ships the nested sources getter fix from 4518938.
+patchedDependencies:
+  source-map@0.8.0: patches/source-map.patch

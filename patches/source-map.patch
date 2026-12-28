@@ -1,0 +1,18 @@
+diff --git a/lib/source-map-consumer.js b/lib/source-map-consumer.js
+--- a/lib/source-map-consumer.js
++++ b/lib/source-map-consumer.js
+@@ -795,8 +795,12 @@ class IndexedSourceMapConsumer extends SourceMapConsumer {
+   get sources() {
+     const sources = [];
+     for (let i = 0; i < this._sections.length; i++) {
+-      for (let j = 0; j < this._sections[i].consumer.sources.length; j++) {
+-        sources.push(this._sections[i].consumer.sources[j]);
++      // Read the getter once per section: for a nested indexed map it is
++      // itself this getter, and re-reading it per item is exponential in the
++      // nesting depth.
++      const sectionSources = this._sections[i].consumer.sources;
++      for (let j = 0; j < sectionSources.length; j++) {
++        sources.push(sectionSources[j]);
+       }
+     }
+     return sources;
