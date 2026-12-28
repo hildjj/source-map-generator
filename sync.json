@@ -1,0 +1,127 @@
+{
+  "files": [
+    {
+      "name": "lib/array-set.js",
+      "local": "lib/array-set.js",
+      "commit": "7a263408de1b60e60b6220ca3e36d9b3e4aa047d",
+      "sha256": "5931f3f50b6558d4548d5d755d98f50a40d869e668f5d01ee52b907c8946b04a"
+    },
+    {
+      "name": "lib/base64-vlq.js",
+      "local": "lib/base64-vlq.js",
+      "commit": "7a263408de1b60e60b6220ca3e36d9b3e4aa047d",
+      "sha256": "785464e83e61aef6790c30d92f7a9072adde40cc8825b04f93188abe7f0fc380"
+    },
+    {
+      "name": "lib/base64.js",
+      "local": "lib/base64.js",
+      "commit": "288522487334fb56e0aa735ef3c32b8eee5ebfb5",
+      "sha256": "86e5009399f3ded46d4b00e460ae5ab48ebbd5086ded8b9ed084d86b3ff8aedb"
+    },
+    {
+      "name": "lib/binary-search.js",
+      "local": "lib/binary-search.js",
+      "commit": "7a263408de1b60e60b6220ca3e36d9b3e4aa047d",
+      "sha256": "660c4f353089e2c55b64d79973a7f2edfb6ff15a2556924a883242ec8c9e33f2"
+    },
+    {
+      "name": "lib/mapping-list.js",
+      "local": "lib/mapping-list.js",
+      "commit": "7a263408de1b60e60b6220ca3e36d9b3e4aa047d",
+      "sha256": "9511940363ec8554a6dec390d64c4996da396ab22cf03b512c1e936b5d1359da"
+    },
+    {
+      "name": "lib/source-map-generator.js",
+      "local": "lib/source-map-generator.js",
+      "commit": "288522487334fb56e0aa735ef3c32b8eee5ebfb5",
+      "sha256": "1f497392adc5ace1857ce7c9cd1ca21581133663230b59daea2717c27debe6c8"
+    },
+    {
+      "name": "lib/source-node.js",
+      "local": "lib/source-node.js",
+      "commit": "288522487334fb56e0aa735ef3c32b8eee5ebfb5",
+      "sha256": "e9bd331183fb6d809f8945ea2d0c4ee069de715fec362ea9c11bf29f16e0c895"
+    },
+    {
+      "name": "lib/util.js",
+      "local": "lib/util.js",
+      "commit": "288522487334fb56e0aa735ef3c32b8eee5ebfb5",
+      "sha256": "3590715af18198daccb90a61bbe87676b32674602f543cecfa8b579f1bef482c"
+    },
+    {
+      "name": "source-map.d.ts",
+      "local": "source-map.d.ts",
+      "commit": "288522487334fb56e0aa735ef3c32b8eee5ebfb5",
+      "sha256": "89dcbbf69b16cd94043e16c7fbcfa04256577ec98bb8ae894833d2a922394db4"
+    },
+    {
+      "name": "source-map.js",
+      "local": "source-map.js",
+      "commit": "60adcb064bf033702d954d6d3f9bc3635dcb744b",
+      "sha256": "5309795982d55c907a7df463cb4ab94e0e76576a5d076a114619ec0df83de6fc",
+      "mtime": "2024-04-20T14:08:32.808Z"
+    },
+    {
+      "name": "test/run-tests.js",
+      "local": "test/run-tests.js",
+      "commit": "288522487334fb56e0aa735ef3c32b8eee5ebfb5",
+      "sha256": "f8d8ac29b1c3d0ae3e5368e2df3c5b0577e69356b00a6cd537a13c571a4c53ce"
+    },
+    {
+      "name": "test/test-api.js",
+      "local": "test/test-api.js",
+      "commit": "288522487334fb56e0aa735ef3c32b8eee5ebfb5",
+      "sha256": "d4fc452019d4eb40982e180851d6ca22b94426f6c584fee4245ccd2588a61ce0"
+    },
+    {
+      "name": "test/test-array-set.js",
+      "local": "test/test-array-set.js",
+      "commit": "288522487334fb56e0aa735ef3c32b8eee5ebfb5",
+      "sha256": "74215757d8387a87d5bbc9121bc979f53280b206a836a9de60d2fd82f49a2f9d"
+    },
+    {
+      "name": "test/test-base64-vlq.js",
+      "local": "test/test-base64-vlq.js",
+      "commit": "288522487334fb56e0aa735ef3c32b8eee5ebfb5",
+      "sha256": "1c26940647b2dafcbc898d4fbcf28e6d4bebb4e77a09c264c87c8f649fdd2362"
+    },
+    {
+      "name": "test/test-base64.js",
+      "local": "test/test-base64.js",
+      "commit": "288522487334fb56e0aa735ef3c32b8eee5ebfb5",
+      "sha256": "77978118c09611e4005badc22fbf1c4b09c428662dbeb1e3eb3bc8e0ed177455"
+    },
+    {
+      "name": "test/test-dog-fooding.js",
+      "local": "test/test-dog-fooding.js",
+      "commit": "288522487334fb56e0aa735ef3c32b8eee5ebfb5",
+      "sha256": "9d4b28d4e73f9454f1eb6de3ef9eb7e39ed1fb71355e185b1a2ff815d31b37f3"
+    },
+    {
+      "name": "test/test-source-map-generator.js",
+      "local": "test/test-source-map-generator.js",
+      "commit": "4518938943f8e47f8427aa0287d38460a0ff670c",
+      "sha256": "891d8943785871d8a8dc73d97424f66b8e331dd3712c68fa79c582a348b11ef0",
+      "mtime": "2026-12-28T21:46:11.630Z"
+    },
+    {
+      "name": "test/test-source-node.js",
+      "local": "test/test-source-node.js",
+      "commit": "288522487334fb56e0aa735ef3c32b8eee5ebfb5",
+      "sha256": "7301349e5dba6b9ff62f2a5f2e88fee32c7413b254810f0b5e0f86807f902e3e"
+    },
+    {
+      "name": "test/test-util.js",
+      "local": "test/test-util.js",
+      "commit": "288522487334fb56e0aa735ef3c32b8eee5ebfb5",
+      "sha256": "a933c6d549642eac1eb7990a78fc16006c2165b9aadb6b13f990df00dbdffe13"
+    },
+    {
+      "name": "test/util.js",
+      "local": "test/util.js",
+      "commit": "288522487334fb56e0aa735ef3c32b8eee5ebfb5",
+      "sha256": "6e9ed9d57cc310385be36a697399dfdf5304f71c19af587b833826043e7719f1"
+    }
+  ],
+  "time": "2026-12-28T21:58:32.500Z"
+}
